@@ -26,8 +26,8 @@ class ArxivSettings(DefaultSettings):
     )
     pdf_cache_dir: str = "./data/arxiv_pdfs"
     rate_limit_delay: float = 3.0  # seconds between requests
-    timeout_seconds: int = 30
-    max_results: int = 100
+    timeout_seconds: int = 300
+    max_results: int = 200
     search_category: str = "cs.AI"  # Default category to search
 
 
