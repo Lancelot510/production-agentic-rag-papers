@@ -34,7 +34,7 @@ class ArxivSettings(DefaultSettings):
 class PDFParserSettings(DefaultSettings):
     """PDF parser service settings."""
 
-    max_pages: int = 30
+    max_pages: int = 100
     max_file_size_mb: int = 20
     do_ocr: bool = False
     do_table_structure: bool = True
