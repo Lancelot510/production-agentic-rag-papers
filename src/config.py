@@ -61,8 +61,8 @@ class PDFParserSettings(BaseConfigSettings):
         case_sensitive=False,
     )
 
-    max_pages: int = 30
-    max_file_size_mb: int = 20
+    max_pages: int = 100
+    max_file_size_mb: int = 25
     do_ocr: bool = False
     do_table_structure: bool = True
 
