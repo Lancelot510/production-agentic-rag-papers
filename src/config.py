@@ -31,7 +31,7 @@ class ArxivSettings(BaseConfigSettings):
     base_url: str = "https://export.arxiv.org/api/query"
     pdf_cache_dir: str = "./data/arxiv_pdfs"
     rate_limit_delay: float = 3.0
-    timeout_seconds: int = 30
+    timeout_seconds: int = 300
     max_results: int = 15
     search_category: str = "cs.AI"
     download_max_retries: int = 3
@@ -61,8 +61,8 @@ class PDFParserSettings(BaseConfigSettings):
         case_sensitive=False,
     )
 
-    max_pages: int = 30
-    max_file_size_mb: int = 20
+    max_pages: int = 100
+    max_file_size_mb: int = 25
     do_ocr: bool = False
     do_table_structure: bool = True
 
